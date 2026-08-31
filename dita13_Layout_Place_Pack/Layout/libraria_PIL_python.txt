@@ -1,0 +1,8 @@
+per me funksionu PIL libraria duhet me isntalu ne visual studio code kete komand :
+pip install Pillow
+
+Error fix:
+pip install Pillow==9.5.0
+se nuk po bon te Pillow 10
+
+te provohet ne IDLE
